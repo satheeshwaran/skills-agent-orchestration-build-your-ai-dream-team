@@ -1,0 +1,52 @@
+{
+  "projects": [
+    {
+      "name": "Docs Site Refresh",
+      "owner": "Mona Lisa",
+      "status": "on-track",
+      "recentActivity": "Merged the new navigation sidebar and updated 12 getting-started pages.",
+      "priority": "high",
+      "summary": "Rebuilding the contributor docs so new folks can find setup guides in under a minute."
+    },
+    {
+      "name": "CI Pipeline Speedup",
+      "owner": "Hubot Martinez",
+      "status": "at-risk",
+      "recentActivity": "Test caching cut build time by 30%, but flaky integration tests are blocking rollout.",
+      "priority": "high",
+      "summary": "Cutting pull request check time from 18 minutes to under 8 minutes."
+    },
+    {
+      "name": "Accessibility Audit",
+      "owner": "Priya Natarajan",
+      "status": "blocked",
+      "recentActivity": "Waiting on design sign-off for the new color tokens before fixing contrast issues.",
+      "priority": "medium",
+      "summary": "Reviewing every public page against WCAG 2.2 AA and filing fixes as good first issues."
+    },
+    {
+      "name": "Release Notes Bot",
+      "owner": "Octocat Chen",
+      "status": "completed",
+      "recentActivity": "Shipped v1.0 and published release notes for the last two releases automatically.",
+      "priority": "low",
+      "summary": "A small bot that drafts release notes from merged pull request labels."
+    },
+    {
+      "name": "Contributor Onboarding Guide",
+      "owner": "Sam Okafor",
+      "status": "on-track",
+      "recentActivity": "Drafted the first-week checklist and collected feedback from three new contributors.",
+      "priority": "medium",
+      "summary": "A friendly step-by-step path from first clone to first merged pull request."
+    },
+    {
+      "name": "Issue Triage Dashboard",
+      "owner": "Alex Rivera",
+      "status": "at-risk",
+      "recentActivity": "Label sync script is behind schedule after the API rate limit change.",
+      "priority": "low",
+      "summary": "One view of untriaged issues so maintainers can respond within two days."
+    }
+  ]
+}
